@@ -7,7 +7,7 @@
 ### Mr.Somlerk 
 * Created the column of working table (Plan, Doing, Check, Done)
 * Created Git
-* Created activity diagram in 
+* Created activity diagram in [Activity diagram](https://github.com/abook40/CSC319-Group6/wiki/Activity-Diagram)
 * Committed the initial activity diagram design in commit 55fb8c9
 
 ***
