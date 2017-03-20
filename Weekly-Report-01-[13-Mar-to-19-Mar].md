@@ -13,7 +13,7 @@
 ***
 
 ###  Ms.Napat 
-* done the Class diagram in [https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram](Class diagram)
+* done the Class diagram in [Class diagram](https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram).
 * designed the relationship of the classes
 * move that diagram to checking column.
 * Committed the initial class diagram design in commit c75e6a9
