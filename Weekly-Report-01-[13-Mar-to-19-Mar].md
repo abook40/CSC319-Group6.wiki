@@ -24,7 +24,7 @@
 
 Mr.Zi feng 
 
-* Done the use case diagram
+* Done the use case diagram in [Use Case diagram](https://github.com/abook40/CSC319-Group6/wiki/Use-Case-Diagram).
 * move to check method.
 * Committed the initial Use Case Diagram in commit 5bd94f4
 * Do the report
