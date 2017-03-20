@@ -17,7 +17,7 @@
 * designed the relationship of the classes
 * move that diagram to checking column.
 * Committed the initial class diagram design in commit c75e6a9
-* Created Sequence diagram design.
+* Created Sequence diagram design in [Sequence diagram](https://github.com/abook40/CSC319-Group6.wiki.git).
 * Committed the initial Sequence diagram design in commit a90ecb1
 
 ***
