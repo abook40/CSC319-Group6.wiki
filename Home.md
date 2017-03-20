@@ -23,6 +23,9 @@ CheckPoint "6:33 PM. 19 Mar 2017"
     19/03/2017: Meeting on Facebook to clarify individual tasks. 
 
     20/03/2017: All met to discuss UML diagrams.
-
                 Ollie created use case diagram.
+                Ollie analysed project task.
+                Somlerk created activity diagram.
+                Napat created sequence diagram.
+                
   
