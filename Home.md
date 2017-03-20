@@ -12,8 +12,6 @@
 
 CheckPoint "6:33 PM. 19 Mar 2017"
 
-## Weekly Report starting at 3/19/2017
-
     14/03/2017: Somlerk and Ollie to evaluate topic. Napat came later and topic was explained to her.
     
     16/03/2017: Somlerk and Napat discussed what was to be completed by 21/03
