@@ -7,17 +7,17 @@
 ### Mr.Somlerk 
 * Created the column of working table (Plan, Doing, Check, Done)
 * Created Git
-* Created activity diagram
+* Created activity diagram in 
 * Committed the initial activity diagram design in commit 55fb8c9
 
 ***
 
 ###  Ms.Napat 
-* done the Class diagram
+* done the Class diagram in [https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram](Class diagram)
 * designed the relationship of the classes
 * move that diagram to checking column.
 * Committed the initial class diagram design in commit c75e6a9
-* Created Sequence diagram design in [Sequence diagram](https://github.com/abook40/CSC319-Group6.wiki.git).
+* Created Sequence diagram design in [Sequence diagram](https://github.com/abook40/CSC319-Group6/wiki/Sequence-Diagram).
 * Committed the initial Sequence diagram design in commit a90ecb1
 
 ***
