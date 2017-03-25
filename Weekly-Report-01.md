@@ -1,10 +1,11 @@
 ## Weekly Report
-   This week we analysis the our topic and think about diagrams.(Use case, Activity, Class, Sequence)
-   /* We had a meeting to analyse the project statement together to make all of us not misunderstanding the project. We designed the project as well as some diagrams in this week. */
+_Effective 13 Mar to 19 Mar_
+
+In this week we analysed the topic and thought about the UML diagrams.
 
 ***
 
-### Mr.Somlerk 
+### Mr. Somlerk 
 * Created the column of working table (Plan, Doing, Check, Done)
 * Created Git
 * Created activity diagram in [Activity diagram](https://github.com/abook40/CSC319-Group6/wiki/Activity-Diagram)
@@ -13,7 +14,7 @@
 
 ***
 
-###  Ms.Napat 
+###  Ms. Napat 
 * Done the Class diagram in [Class diagram](https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram).
 * Designed the relationship of the classes
 * Move that diagram to checking column.
@@ -23,7 +24,7 @@
 
 ***
 
-###  Mr.Zi Feng 
+###  Mr. Zi Feng 
 
 * Done the use case diagram in [Use Case diagram](https://github.com/abook40/CSC319-Group6/wiki/Use-Case-Diagram).
 * Designed the relationship of the use case.
