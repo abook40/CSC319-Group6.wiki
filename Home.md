@@ -14,10 +14,10 @@ How it does this is by:
 
 2. Assigning words into a WordEntry object 
 
-    Where each WordEntry object contains:
-    * The word
-    * Score of how positive a word is
-    * Number of occurences
+   > Where each WordEntry object contains:
+   > * The word
+   > * Score of how positive a word is
+   > * Number of occurences
 
 3. Storing WordEntry objects into HashTable.
 
