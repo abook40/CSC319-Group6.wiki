@@ -1,4 +1,4 @@
 # Class Diagram
 
 
-![](https://github.com/abook40/CSC319-Group6/blob/master/Class%20Diagram.png?raw=true)
+![](https://raw.githubusercontent.com/abook40/CSC319-Group6/master/Class%20Diagram%20v2.png)
