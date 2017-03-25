@@ -1,6 +1,6 @@
 # Welcome to the CSC319-Group6 wiki!
 
-This is the Git Wiki for CSC319 of CS course in SIT, KMUTT for 2016.
+Github wiki for the project "Movie Review: Sentiment Analysis"
 
 ## Project Description   
 
