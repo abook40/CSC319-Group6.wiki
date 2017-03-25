@@ -1,6 +1,6 @@
 # Welcome to the CSC319-Group6 wiki!
 
-_Github wiki for the project "Movie Review: Sentiment Analysis")_
+_Github wiki for the project "Movie Review: Sentiment Analysis". Group 6._
 
 ## Project Description   
 
