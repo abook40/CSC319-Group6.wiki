@@ -1,6 +1,6 @@
 ## Weekly Report
    This week we analysis the our topic and think about diagrams.(Use case, Activity, Class, Sequence)
-   /* we did the meeting to analyze the project statement together to make all of us not misunderstanding the project. We designed the project as well as some diagrams in this week. */
+   /* We had a meeting to analyse the project statement together to make all of us not misunderstanding the project. We designed the project as well as some diagrams in this week. */
 
 ***
 
@@ -14,18 +14,19 @@
 ***
 
 ###  Ms.Napat 
-* done the Class diagram in [Class diagram](https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram).
-* designed the relationship of the classes
-* move that diagram to checking column.
+* Done the Class diagram in [Class diagram](https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram).
+* Designed the relationship of the classes
+* Move that diagram to checking column.
 * Committed the initial class diagram design in commit c75e6a9
 * Created Sequence diagram design in [Sequence diagram](https://github.com/abook40/CSC319-Group6/wiki/Sequence-Diagram).
 * Committed the initial Sequence diagram design in commit a90ecb1
 
 ***
 
-Mr.Zi feng 
+###  Mr.Zi Feng 
 
 * Done the use case diagram in [Use Case diagram](https://github.com/abook40/CSC319-Group6/wiki/Use-Case-Diagram).
-* move to check method.
+* Move to check method.
 * Committed the initial Use Case Diagram in commit 5bd94f4
-* Do the report
+* Done the report
+* 
