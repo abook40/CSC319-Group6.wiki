@@ -29,4 +29,3 @@
 * Move to check method.
 * Committed the initial Use Case Diagram in commit 5bd94f4
 * Done the report
-* 
