@@ -35,6 +35,6 @@ Sample outputs:
        The review has an average value of 2.39219
        Positive Sentiment
 
-[First week of Weekly Backlog Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Backlog-Report-01-%5B13-Mar-to-19-Mar%5D)
+[First week of Weekly Backlog Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Backlog-Report-1)
 
-[First week of Weekly Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Report-01-%5B13-Mar-to-19-Mar%5D)
+[First week of Weekly Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Report-1)
