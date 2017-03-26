@@ -13,9 +13,9 @@ _Effective periods: 13 Mar to 19 Mar_
 |19/3| Meeting on Facebook to clarify individual tasks| 
 |20/3| All met to discuss UML diagrams|
 |21/3| Ollie created use case diagram|
-||Ollie summarised project task and compiled A+D report|
-||Somlerk created activity diagram|
-||Napat created sequence diagram|
+|    |Ollie summarised project task and compiled A+D report|
+|    |Somlerk created activity diagram|
+|    |Napat created sequence diagram|
 |22/3| All cleaned up diagrams|
 |26/3| Created burndown chart |
                 
