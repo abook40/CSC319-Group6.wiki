@@ -2,6 +2,8 @@
 
 _Effective periods: 13 Mar to 19 Mar_
 
+![](https://raw.githubusercontent.com/abook40/CSC319-Group6/master/Burndown%20Week%201.png)
+
 |Date| Description of events |
 |--- | :--- |
 |14/3| Somlerk and Ollie to evaluate topic. Napat came later and topic was explained to her |
