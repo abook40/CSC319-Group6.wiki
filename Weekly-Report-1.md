@@ -32,3 +32,4 @@ In this week we analysed the topic and thought about the UML diagrams.
 * Committed the initial Use Case Diagram `in commit 5bd94f4`
 * Done the report
 * Finished Burndown
+* Edited class diagram
