@@ -1,5 +1,3 @@
-# **Weekly Back Log**
-
 ### Burndownchart
 _Effective periods: 13 Mar to 19 Mar_
 
