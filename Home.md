@@ -37,7 +37,7 @@ Sample outputs:
 
 Description of method functions in this link: [API Documentation](https://github.com/abook40/CSC319-Group6/wiki/API-for-Sedimentary-Analysis)
 
-Reports:
+#### Reports:
 
 [First week of Weekly Backlog Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Backlog-Report-1)
 
