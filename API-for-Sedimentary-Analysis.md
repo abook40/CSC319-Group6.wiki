@@ -1,4 +1,3 @@
-# API for Sendimentary Analysis
 ### Table of Contents  
 [Class: HashTable](#hashtable)
 
