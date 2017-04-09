@@ -1,4 +1,3 @@
-## Weekly Report
 _Effective 13 Mar to 19 Mar_
 
 In this week we analysed the topic and thought about the UML diagrams.
