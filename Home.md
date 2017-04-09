@@ -3,7 +3,7 @@
 _Github wiki for the project "Movie Review: Sentiment Analysis". Group 6._
 
 | Table of Contents |
-| :---: |
+| :--- |
 | ***General*** |
 |[Project Description](https://github.com/abook40/CSC319-Group6/wiki/Project-Description)|
 |[API Documentation](https://github.com/abook40/CSC319-Group6/wiki/API-for-Sedimentary-Analysis)|
