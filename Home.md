@@ -35,9 +35,9 @@ Sample outputs:
        The review has an average value of 2.39219
        Positive Sentiment
 
-Description of method functions below:
+Description of method functions in this link: [API Documentation](https://github.com/abook40/CSC319-Group6/wiki/API-for-Sedimentary-Analysis)
 
-[API Documentation](https://github.com/abook40/CSC319-Group6/wiki/API-for-Sedimentary-Analysis)
+Reports:
 
 [First week of Weekly Backlog Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Backlog-Report-1)
 
