@@ -5,6 +5,7 @@ This week we discuss about api met with CSC105 to present project1 in small grou
 
 ### Mr. Somlerk 
 * Finished Activity diagram
+* Created group for chasing with CSC105
 
 ***
 
