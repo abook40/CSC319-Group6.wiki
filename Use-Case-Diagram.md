@@ -1,5 +1,3 @@
-# Use Case diagram
-
 The use case diagram is an overview of functions or use cases and actors. The relationships between actors and use cases show that an actor can use a certain function of the whole program.
 
 Use Case Diagram Description:
