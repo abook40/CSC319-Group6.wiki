@@ -1,6 +1,10 @@
 # Welcome to the CSC319-Group6 wiki!
 
-_Github wiki for the project "Movie Review: Sentiment Analysis". Group 6._
+Application : Movie Sentiment Analysis
+
+Author : CSC319 Group6 @Computer Science Department, SIT, KMUTT, 2016
+
+Description : A movie review score calculator derive from movie reviews.
 
 | Table of Contents |
 | :--- |
@@ -12,6 +16,3 @@ _Github wiki for the project "Movie Review: Sentiment Analysis". Group 6._
 |[Class](https://github.com/abook40/CSC319-Group6/wiki/Class-Diagram)|
 |[Activity](https://github.com/abook40/CSC319-Group6/wiki/Activity-Diagram)|
 |[Sequence](https://github.com/abook40/CSC319-Group6/wiki/Sequence-Diagram)|
-| ***Reports*** |
-|[First week of Weekly Backlog Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Backlog-Report-1)|
-|[First week of Weekly Report](https://github.com/abook40/CSC319-Group6/wiki/Weekly-Report-1)|
