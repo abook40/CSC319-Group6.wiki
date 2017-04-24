@@ -1,18 +1,6 @@
 _Effective 16 April 2017_
 
-
-
-***
-
-### Mr. Somlerk 
-* 
+It is Songkran weekend. So, we take a rest
 
 ***
 
-###  Ms. Napat 
-* 
-
-***
-
-###  Mr. Zi Feng 
-* 
